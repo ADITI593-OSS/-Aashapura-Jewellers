@@ -1,0 +1,18 @@
+{
+  "short_name": "Aashapura",
+  "name": "Aashapura Jewellers — Gold & Diamonds",
+  "description": "AI-Powered Gold Jewellery E-Commerce Platform with Live Gold Rates",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0B1120",
+  "theme_color": "#0B1120",
+  "display": "standalone",
+  "orientation": "portrait"
+}
